@@ -1,0 +1,11 @@
+../Core/USR/USB/Inc/crc16_ccitt.h:38:24:crc16_ccitt_false_init	1
+../Core/USR/USB/Src/usb_proto.c:64:17:rb_used	1
+../Core/USR/USB/Src/usb_proto.c:69:16:rb_peek	1
+../Core/USR/USB/Src/usb_proto.c:74:13:rb_drop	1
+../Core/USR/USB/Src/usb_proto.c:79:13:rb_write	3
+../Core/USR/USB/Src/usb_proto.c:96:6:UsbProto_Init	1
+../Core/USR/USB/Src/usb_proto.c:105:6:UsbProto_RxFeed	3
+../Core/USR/USB/Src/usb_proto.c:115:12:send_frame	10
+../Core/USR/USB/Src/usb_proto.c:170:5:UsbProto_Send	1
+../Core/USR/USB/Src/usb_proto.c:175:5:UsbProto_SendAck	4
+../Core/USR/USB/Src/usb_proto.c:195:6:UsbProto_Process	14

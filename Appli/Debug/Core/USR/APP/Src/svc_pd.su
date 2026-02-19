@@ -1,0 +1,7 @@
+../Core/USR/APP/Src/svc_pd.c:36:16:port_to_idx	16	static
+../Core/USR/APP/Src/svc_pd.c:41:13:vbuspg_debounce	24	static
+../Core/USR/APP/Src/svc_pd.c:72:19:level_from_pins	16	static
+../Core/USR/APP/Src/svc_pd.c:92:13:read_rdo	32	static
+../Core/USR/APP/Src/svc_pd.c:113:13:update_one	24	static
+../Core/USR/APP/Src/svc_pd.c:139:6:PD_UpdateAll	16	static
+../Core/USR/APP/Src/svc_pd.c:145:13:PD_Get	16	static

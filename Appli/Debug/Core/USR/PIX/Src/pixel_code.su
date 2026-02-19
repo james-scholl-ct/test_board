@@ -1,0 +1,4 @@
+../Core/USR/PIX/Src/pixel_code.c:86:6:PixelCode_Init	4	static
+../Core/USR/PIX/Src/pixel_code.c:93:10:PixelCode_ToIndex	24	static
+../Core/USR/PIX/Src/pixel_code.c:112:10:PixelCode_Crc32	4	static
+../Core/USR/PIX/Src/pixel_code.c:117:10:PixelCode_Version	4	static

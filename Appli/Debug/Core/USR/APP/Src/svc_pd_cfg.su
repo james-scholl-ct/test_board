@@ -1,0 +1,11 @@
+../Core/USR/APP/Src/svc_pd_cfg.c:66:17:crc16_ccitt_0x1021	32	static
+../Core/USR/APP/Src/svc_pd_cfg.c:98:13:read_u32	24	static
+../Core/USR/APP/Src/svc_pd_cfg.c:112:13:write_u32	24	static
+../Core/USR/APP/Src/svc_pd_cfg.c:124:13:check_one	32	static
+../Core/USR/APP/Src/svc_pd_cfg.c:146:13:PdCfg_CheckAll	24	static
+../Core/USR/APP/Src/svc_pd_cfg.c:175:13:PdCfg_ApplyRuntimeAll	16	static
+../Core/USR/APP/Src/svc_pd_cfg.c:193:13:PdCfg_ProgramNvmAll	4	static
+../Core/USR/APP/Src/svc_pd_cfg.c:229:13:PdCfg_NvmBootCheck	144	static
+../Core/USR/APP/Src/svc_pd_cfg.c:294:6:PdCfg_NvmImageValid	8	static
+../Core/USR/APP/Src/svc_pd_cfg.c:300:6:PdCfg_NvmNeedProgram	8	static
+../Core/USR/APP/Src/svc_pd_cfg.c:306:6:PdCfg_NvmPortMatch	16	static

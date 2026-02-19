@@ -1,0 +1,10 @@
+../Core/USR/USB/Src/usb_cmd.c:36:17:u16_le	1
+../Core/USR/USB/Src/usb_cmd.c:41:13:put_u32_le	1
+../Core/USR/USB/Src/usb_cmd.c:50:17:crc32_ieee_update	3
+../Core/USR/USB/Src/usb_cmd.c:66:6:UsbCmd_Init	4
+../Core/USR/USB/Src/usb_cmd.c:98:13:handle_ping	1
+../Core/USR/USB/Src/usb_cmd.c:106:13:handle_map_info	1
+../Core/USR/USB/Src/usb_cmd.c:127:13:handle_set_by_index	4
+../Core/USR/USB/Src/usb_cmd.c:161:13:handle_set_by_addr16	5
+../Core/USR/USB/Src/usb_cmd.c:199:13:handle_set_by_pixcode16	5
+../Core/USR/USB/Src/usb_cmd.c:238:6:UsbCmd_HandleFrame	9

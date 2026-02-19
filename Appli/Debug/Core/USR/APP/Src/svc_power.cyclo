@@ -1,0 +1,3 @@
+../Core/USR/APP/Src/svc_power.c:25:6:Power_OffAll	1
+../Core/USR/APP/Src/svc_power.c:33:6:Power_AnalogApply	2
+../Core/USR/APP/Src/svc_power.c:46:14:Power_ReadStatus	1

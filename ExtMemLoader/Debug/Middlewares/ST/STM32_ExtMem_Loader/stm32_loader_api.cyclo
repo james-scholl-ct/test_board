@@ -1,0 +1,8 @@
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/STM32Cube/stm32_loader_api.c:186:43:Reset_Handler	1
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/STM32Cube/stm32_loader_api.c:220:5:main	6
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/STM32Cube/stm32_loader_api.c:275:10:Init	2
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/STM32Cube/stm32_loader_api.c:322:28:Write	4
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/STM32Cube/stm32_loader_api.c:350:28:MassErase	4
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/STM32Cube/stm32_loader_api.c:377:28:SectorErase	4
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/STM32Cube/stm32_loader_api.c:412:28:Verify	5
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/STM32Cube/stm32_loader_api.c:463:17:CheckSum	14

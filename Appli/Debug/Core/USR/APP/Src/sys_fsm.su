@@ -1,0 +1,6 @@
+../Core/USR/APP/Src/sys_fsm.c:32:13:enter	16	static
+../Core/USR/APP/Src/sys_fsm.c:113:13:fault	16	static
+../Core/USR/APP/Src/sys_fsm.c:124:6:SYS_Fsm_Init	32	static
+../Core/USR/APP/Src/sys_fsm.c:136:13:digital_ok	16	static
+../Core/USR/APP/Src/sys_fsm.c:143:6:SYS_Fsm_Tick1ms	136	static
+../Core/USR/APP/Src/sys_fsm.c:476:6:SYS_Fsm_Dispatch	16	static

@@ -1,0 +1,10 @@
+../Core/USR/BSP/Src/bsp_fast.c:24:20:active_to_raw_fast	2
+../Core/USR/BSP/Src/bsp_fast.c:31:6:BSP_FAST_Init	1
+../Core/USR/BSP/Src/bsp_fast.c:40:20:bsrr_write	2
+../Core/USR/BSP/Src/bsp_fast.c:52:6:BSP_FAST_WriteRaw	3
+../Core/USR/BSP/Src/bsp_fast.c:64:6:BSP_FAST_WriteActive	3
+../Core/USR/BSP/Src/bsp_fast.c:76:6:BSP_FAST_DelayCycles	2
+../Core/USR/BSP/Src/bsp_fast.c:86:6:BSP_FAST_PulseActive_cycles	1
+../Core/USR/BSP/Src/bsp_fast.c:93:6:BSP_FAST_CHG_Select	1
+../Core/USR/BSP/Src/bsp_fast.c:110:6:BSP_FAST_DAC_CLR_Assert	1
+../Core/USR/BSP/Src/bsp_fast.c:115:6:BSP_FAST_DAC_LDAC_PulseAll_cycles	12

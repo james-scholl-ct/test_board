@@ -1,0 +1,2 @@
+../Core/USR/USB/Src/crc16_ccitt.c:25:10:crc16_ccitt_false	16	static
+../Core/USR/USB/Src/crc16_ccitt.c:30:10:crc16_ccitt_false_update	32	static

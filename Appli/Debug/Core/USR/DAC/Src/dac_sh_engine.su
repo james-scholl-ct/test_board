@@ -1,0 +1,7 @@
+../Core/USR/DAC/Src/dac_sh_engine.c:56:20:set_pix_group_safe	24	static
+../Core/USR/DAC/Src/dac_sh_engine.c:64:27:program_region_sh	48	static,ignoring_inline_asm
+../Core/USR/DAC/Src/dac_sh_engine.c:112:20:dacsh_stream_restart	8	static
+../Core/USR/DAC/Src/dac_sh_engine.c:131:6:DAC_SH_Engine_Init	8	static
+../Core/USR/DAC/Src/dac_sh_engine.c:148:6:DAC_SH_Engine_SetEnable	16	static
+../Core/USR/DAC/Src/dac_sh_engine.c:173:6:DAC_SH_Engine_IsEnabled	4	static
+../Core/USR/DAC/Src/dac_sh_engine.c:179:6:DAC_SH_Engine_Task	16	static

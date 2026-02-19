@@ -1,0 +1,3 @@
+../Core/USR/APP/Src/svc_usb_proto.c:28:6:UsbProtoSvc_Init	8	static
+../Core/USR/APP/Src/svc_usb_proto.c:35:6:UsbProtoSvc_RxFeed	16	static
+../Core/USR/APP/Src/svc_usb_proto.c:40:6:UsbProtoSvc_Process	16	static

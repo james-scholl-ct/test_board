@@ -1,0 +1,1 @@
+../Core/USR/BSP/Src/bsp_mpu.c:24:6:BSP_MPU_ConfigFmcDacWindow	24	static,ignoring_inline_asm

@@ -1,0 +1,6 @@
+../Core/USR/APP/Src/indicator.c:29:13:blink	32	static
+../Core/USR/APP/Src/indicator.c:36:13:rgb	16	static
+../Core/USR/APP/Src/indicator.c:37:13:single	16	static
+../Core/USR/APP/Src/indicator.c:39:6:IND_Init	8	static
+../Core/USR/APP/Src/indicator.c:49:6:IND_Apply	16	static
+../Core/USR/APP/Src/indicator.c:59:6:IND_Tick100us	24	static

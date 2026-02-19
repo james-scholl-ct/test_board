@@ -1,0 +1,2 @@
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/core/systick_management.c:44:19:HAL_InitTick	24	static
+C:/WorkStation/HardwareDesign/Firmware/GithubRepository/Board_Project/Middlewares/ST/STM32_ExtMem_Loader/core/systick_management.c:66:10:HAL_GetTick	4	static

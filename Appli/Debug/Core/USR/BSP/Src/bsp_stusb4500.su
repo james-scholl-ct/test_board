@@ -1,0 +1,11 @@
+../Core/USR/BSP/Src/bsp_stusb4500.c:54:26:ftp_wait_req_clear	24	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:72:26:ftp_unlock	16	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:77:26:ftp_exec	24	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:93:19:BSP_STUSB4500_NvmReadAll	24	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:127:19:BSP_STUSB4500_NvmWriteAll	24	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:181:24:addr8	16	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:186:23:addr7_by_port	16	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:191:19:BSP_STUSB4500_ReadReg	40	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:203:19:BSP_STUSB4500_WriteReg	40	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:210:19:BSP_STUSB4500_Read	40	static
+../Core/USR/BSP/Src/bsp_stusb4500.c:222:19:BSP_STUSB4500_Write	40	static

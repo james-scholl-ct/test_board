@@ -1,0 +1,8 @@
+../Core/USR/PIX/Src/pixel_voltage.c:36:20:decode_idx	9
+../Core/USR/PIX/Src/pixel_voltage.c:91:20:prog_set	2
+../Core/USR/PIX/Src/pixel_voltage.c:103:6:PixVoltage_InitDefault	3
+../Core/USR/PIX/Src/pixel_voltage.c:124:6:PixVoltage_RebuildActiveFromPix	2
+../Core/USR/PIX/Src/pixel_voltage.c:134:6:PixVoltage_StageResetFromActive	1
+../Core/USR/PIX/Src/pixel_voltage.c:139:6:PixVoltage_ApplyToActive	1
+../Core/USR/PIX/Src/pixel_voltage.c:144:6:PixVoltage_ApplyToStaging	1
+../Core/USR/PIX/Src/pixel_voltage.c:149:6:PixVoltage_CommitStagingToActive	1

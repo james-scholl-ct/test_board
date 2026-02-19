@@ -1,0 +1,3 @@
+../Core/USR/APP/Src/svc_usb_data.c:39:28:pick_usbd	3
+../Core/USR/APP/Src/svc_usb_data.c:55:6:UsbData_Apply	1
+../Core/USR/APP/Src/svc_usb_data.c:62:6:UsbData_IsConfigured	2
